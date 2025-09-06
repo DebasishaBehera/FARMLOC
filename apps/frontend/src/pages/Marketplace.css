@@ -97,8 +97,8 @@
 .category-filters button {
   padding: 8px 16px;
   border-radius: 20px;
-  border: 1px solid #1c4834;
-  background: rgb(42, 147, 15);
+  border: 1px solid #d1e7dd;
+  background: white;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -120,13 +120,13 @@
 }
 
 .category-filters button.active {
-  background: #46ed3d;
+  background: #71f66a;
   color: white;
-  border-color: #46ed3d;
+  border-color: #71f66a;
 }
 
 .category-filters button:hover {
-  background: rgb(42, 147, 15, 0.8);
+  background: #e8f5e9;
 }
 
 .cart-button {
